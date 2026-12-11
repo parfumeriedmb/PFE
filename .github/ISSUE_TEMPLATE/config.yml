@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Team discussion
+    url: https://github.com/parfumeriedmb/PFE/discussions
+    about: Use discussions for open-ended questions and design conversations.
