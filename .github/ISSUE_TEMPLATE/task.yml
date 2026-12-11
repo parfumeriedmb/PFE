@@ -1,0 +1,30 @@
+name: Task
+description: Track a technical or project task
+title: "[Task]: "
+labels: ["task"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Proposed steps
+      placeholder: |
+        - [ ] ...
+  - type: textarea
+    id: done
+    attributes:
+      label: Definition of done
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Frontend, Backend, Database, DevOps, General]
+    validations:
+      required: true
