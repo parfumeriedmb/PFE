@@ -1,7 +1,6 @@
 name: Task
 description: Track a technical or project task
 title: "[Task]: "
-labels: ["task"]
 body:
   - type: textarea
     id: objective
